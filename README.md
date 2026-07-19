@@ -1,6 +1,6 @@
 # circuit-breaker
 
-A minimal circuit breaker implementation in Go, written to accompany a blog article.
+A minimal circuit breaker implementation in Go.
 
 ## What it does
 
